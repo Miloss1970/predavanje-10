@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Tomislav Nikolic",
+        "age": 31,
+        "height": 181,
+        "gender": "male"
+    },
+    {
+        "name": "Nikola Pavlovic",
+        "age": 34,
+        "height": 191,
+        "gender": "male"
+    },
+    {
+        "name": "Marija Petkovic",
+        "age": 24,
+        "height": 171,
+        "gender": "female"
+    },
+    {
+        "name": "Petar Petrovic",
+        "age": 43,
+        "height": 195,
+        "gender": "male"
+    },
+    {
+        "name": "Petar Petrovic",
+        "age": 43,
+        "height": 195,
+        "gender": "male"
+    }
+]
